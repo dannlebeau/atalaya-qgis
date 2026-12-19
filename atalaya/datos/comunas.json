@@ -1,0 +1,4835 @@
+{
+ "fuente": "INE, cartografía del Censo de Población y Vivienda 2024 (capa Comunal_CPV24); SENAPRED, área de evacuación por tsunami (Visor Chile Preparado, 2024)",
+ "comunas": [
+  {
+   "cut": "01101",
+   "comuna": "IQUIQUE",
+   "provincia": "IQUIQUE",
+   "cod_region": "01",
+   "region": "TARAPACÁ",
+   "bbox": [
+    -70.2125,
+    -21.4389,
+    -69.8198,
+    -20.0633
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "01107",
+   "comuna": "ALTO HOSPICIO",
+   "provincia": "IQUIQUE",
+   "cod_region": "01",
+   "region": "TARAPACÁ",
+   "bbox": [
+    -70.1244,
+    -20.3513,
+    -69.893,
+    -20.0485
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "01401",
+   "comuna": "POZO ALMONTE",
+   "provincia": "DEL TAMARUGAL",
+   "cod_region": "01",
+   "region": "TARAPACÁ",
+   "bbox": [
+    -70.1095,
+    -21.6306,
+    -68.8608,
+    -19.9143
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "01402",
+   "comuna": "CAMIÑA",
+   "provincia": "DEL TAMARUGAL",
+   "cod_region": "01",
+   "region": "TARAPACÁ",
+   "bbox": [
+    -69.7508,
+    -19.6958,
+    -69.1429,
+    -19.0612
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "01403",
+   "comuna": "COLCHANE",
+   "provincia": "DEL TAMARUGAL",
+   "cod_region": "01",
+   "region": "TARAPACÁ",
+   "bbox": [
+    -69.3179,
+    -19.7718,
+    -68.4049,
+    -18.9367
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "01404",
+   "comuna": "HUARA",
+   "provincia": "DEL TAMARUGAL",
+   "cod_region": "01",
+   "region": "TARAPACÁ",
+   "bbox": [
+    -70.2866,
+    -20.1021,
+    -68.9086,
+    -19.0209
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "01405",
+   "comuna": "PICA",
+   "provincia": "DEL TAMARUGAL",
+   "cod_region": "01",
+   "region": "TARAPACÁ",
+   "bbox": [
+    -69.4751,
+    -21.2851,
+    -68.4388,
+    -19.5997
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "02101",
+   "comuna": "ANTOFAGASTA",
+   "provincia": "ANTOFAGASTA",
+   "cod_region": "02",
+   "region": "ANTOFAGASTA",
+   "bbox": [
+    -70.6289,
+    -25.4029,
+    -68.0685,
+    -23.0579
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "02102",
+   "comuna": "MEJILLONES",
+   "provincia": "ANTOFAGASTA",
+   "cod_region": "02",
+   "region": "ANTOFAGASTA",
+   "bbox": [
+    -70.6067,
+    -23.3608,
+    -69.8937,
+    -22.4254
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "02103",
+   "comuna": "SIERRA GORDA",
+   "provincia": "ANTOFAGASTA",
+   "cod_region": "02",
+   "region": "ANTOFAGASTA",
+   "bbox": [
+    -70.0476,
+    -23.9231,
+    -68.6192,
+    -22.5765
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "02104",
+   "comuna": "TALTAL",
+   "provincia": "ANTOFAGASTA",
+   "cod_region": "02",
+   "region": "ANTOFAGASTA",
+   "bbox": [
+    -70.743,
+    -26.061,
+    -68.987,
+    -24.5559
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "02201",
+   "comuna": "CALAMA",
+   "provincia": "EL LOA",
+   "cod_region": "02",
+   "region": "ANTOFAGASTA",
+   "bbox": [
+    -69.1929,
+    -23.1412,
+    -67.9154,
+    -21.0647
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "02202",
+   "comuna": "OLLAGÜE",
+   "provincia": "EL LOA",
+   "cod_region": "02",
+   "region": "ANTOFAGASTA",
+   "bbox": [
+    -68.5358,
+    -21.9817,
+    -68.0596,
+    -20.9345
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "02203",
+   "comuna": "SAN PEDRO DE ATACAMA",
+   "provincia": "EL LOA",
+   "cod_region": "02",
+   "region": "ANTOFAGASTA",
+   "bbox": [
+    -68.7179,
+    -24.327,
+    -66.9905,
+    -22.3817
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "02301",
+   "comuna": "TOCOPILLA",
+   "provincia": "TOCOPILLA",
+   "cod_region": "02",
+   "region": "ANTOFAGASTA",
+   "bbox": [
+    -70.2924,
+    -22.636,
+    -69.7422,
+    -21.423
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "02302",
+   "comuna": "MARÍA ELENA",
+   "provincia": "TOCOPILLA",
+   "cod_region": "02",
+   "region": "ANTOFAGASTA",
+   "bbox": [
+    -69.9824,
+    -22.8807,
+    -68.8608,
+    -21.2851
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "03101",
+   "comuna": "COPIAPÓ",
+   "provincia": "COPIAPÓ",
+   "cod_region": "03",
+   "region": "ATACAMA",
+   "bbox": [
+    -71.1455,
+    -28.1829,
+    -68.2631,
+    -26.6627
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "03102",
+   "comuna": "CALDERA",
+   "provincia": "COPIAPÓ",
+   "cod_region": "03",
+   "region": "ATACAMA",
+   "bbox": [
+    -70.9816,
+    -27.8335,
+    -70.2448,
+    -26.6447
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "03103",
+   "comuna": "TIERRA AMARILLA",
+   "provincia": "COPIAPÓ",
+   "cod_region": "03",
+   "region": "ATACAMA",
+   "bbox": [
+    -70.3816,
+    -28.642,
+    -68.9727,
+    -27.1541
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "03201",
+   "comuna": "CHAÑARAL",
+   "provincia": "CHAÑARAL",
+   "cod_region": "03",
+   "region": "ATACAMA",
+   "bbox": [
+    -70.7261,
+    -26.943,
+    -69.8812,
+    -25.8946
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "03202",
+   "comuna": "DIEGO DE ALMAGRO",
+   "provincia": "CHAÑARAL",
+   "cod_region": "03",
+   "region": "ATACAMA",
+   "bbox": [
+    -70.211,
+    -26.9216,
+    -68.3669,
+    -25.2858
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "03301",
+   "comuna": "VALLENAR",
+   "provincia": "HUASCO",
+   "cod_region": "03",
+   "region": "ATACAMA",
+   "bbox": [
+    -71.2001,
+    -29.3566,
+    -70.0029,
+    -28.0101
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "03302",
+   "comuna": "ALTO DEL CARMEN",
+   "provincia": "HUASCO",
+   "cod_region": "03",
+   "region": "ATACAMA",
+   "bbox": [
+    -70.6198,
+    -29.5351,
+    -69.6866,
+    -28.5724
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "03303",
+   "comuna": "FREIRINA",
+   "provincia": "HUASCO",
+   "cod_region": "03",
+   "region": "ATACAMA",
+   "bbox": [
+    -71.5914,
+    -29.1908,
+    -70.8122,
+    -28.2793
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "03304",
+   "comuna": "HUASCO",
+   "provincia": "HUASCO",
+   "cod_region": "03",
+   "region": "ATACAMA",
+   "bbox": [
+    -71.3148,
+    -28.6176,
+    -70.7704,
+    -27.9637
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "04101",
+   "comuna": "LA SERENA",
+   "provincia": "ELQUI",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -71.3454,
+    -30.1372,
+    -70.6851,
+    -29.5366
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "04102",
+   "comuna": "COQUIMBO",
+   "provincia": "ELQUI",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -71.6712,
+    -30.5097,
+    -71.1099,
+    -29.9327
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "04103",
+   "comuna": "ANDACOLLO",
+   "provincia": "ELQUI",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -71.2214,
+    -30.4041,
+    -70.9061,
+    -30.1093
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "04104",
+   "comuna": "LA HIGUERA",
+   "provincia": "ELQUI",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -71.5499,
+    -29.7179,
+    -70.4443,
+    -29.0373
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "04105",
+   "comuna": "PAIHUANO",
+   "provincia": "ELQUI",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -70.5768,
+    -30.4929,
+    -70.1175,
+    -29.9639
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "04106",
+   "comuna": "VICUÑA",
+   "provincia": "ELQUI",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -71.0748,
+    -30.3973,
+    -69.8091,
+    -29.3565
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "04201",
+   "comuna": "ILLAPEL",
+   "provincia": "CHOAPA",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -71.397,
+    -31.9009,
+    -70.5273,
+    -31.2784
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "04202",
+   "comuna": "CANELA",
+   "provincia": "CHOAPA",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -71.6476,
+    -31.7875,
+    -71.0862,
+    -31.1416
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "04203",
+   "comuna": "LOS VILOS",
+   "provincia": "CHOAPA",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -71.5744,
+    -32.2031,
+    -70.9654,
+    -31.6744
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "04204",
+   "comuna": "SALAMANCA",
+   "provincia": "CHOAPA",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -71.1017,
+    -32.2825,
+    -70.2085,
+    -31.5356
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "04301",
+   "comuna": "OVALLE",
+   "provincia": "LIMARÍ",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -71.7173,
+    -31.2162,
+    -70.853,
+    -30.3108
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "04302",
+   "comuna": "COMBARBALÁ",
+   "provincia": "LIMARÍ",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -71.292,
+    -31.4365,
+    -70.5953,
+    -30.8423
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "04303",
+   "comuna": "MONTE PATRIA",
+   "provincia": "LIMARÍ",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -71.117,
+    -31.3072,
+    -70.2461,
+    -30.4912
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "04304",
+   "comuna": "PUNITAQUI",
+   "provincia": "LIMARÍ",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -71.5523,
+    -31.1768,
+    -71.0191,
+    -30.7086
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "04305",
+   "comuna": "RÍO HURTADO",
+   "provincia": "LIMARÍ",
+   "cod_region": "04",
+   "region": "COQUIMBO",
+   "bbox": [
+    -71.0802,
+    -30.6952,
+    -70.1795,
+    -30.2083
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05101",
+   "comuna": "VALPARAÍSO",
+   "provincia": "VALPARAÍSO",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -80.1146,
+    -33.2135,
+    -71.383,
+    -26.2858
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05102",
+   "comuna": "CASABLANCA",
+   "provincia": "VALPARAÍSO",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.7077,
+    -33.4891,
+    -71.1953,
+    -33.1551
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05103",
+   "comuna": "CONCÓN",
+   "provincia": "VALPARAÍSO",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.5548,
+    -33.0021,
+    -71.3863,
+    -32.9138
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05104",
+   "comuna": "JUAN FERNÁNDEZ",
+   "provincia": "VALPARAÍSO",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -80.837,
+    -33.8151,
+    -78.7686,
+    -33.6058
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05105",
+   "comuna": "PUCHUNCAVÍ",
+   "provincia": "VALPARAÍSO",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.5096,
+    -32.8627,
+    -71.2771,
+    -32.6266
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05107",
+   "comuna": "QUINTERO",
+   "provincia": "VALPARAÍSO",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.5481,
+    -32.9236,
+    -71.3881,
+    -32.7643
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05109",
+   "comuna": "VIÑA DEL MAR",
+   "provincia": "VALPARAÍSO",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.5872,
+    -33.105,
+    -71.4428,
+    -32.9448
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05201",
+   "comuna": "ISLA DE PASCUA",
+   "provincia": "ISLA DE PASCUA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -109.4549,
+    -27.202,
+    -105.3594,
+    -26.4698
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05301",
+   "comuna": "LOS ANDES",
+   "provincia": "LOS ANDES",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -70.6589,
+    -33.1869,
+    -69.9892,
+    -32.7266
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05302",
+   "comuna": "CALLE LARGA",
+   "provincia": "LOS ANDES",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -70.6761,
+    -33.0886,
+    -70.4068,
+    -32.8252
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05303",
+   "comuna": "RINCONADA",
+   "provincia": "LOS ANDES",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -70.767,
+    -32.9599,
+    -70.6484,
+    -32.7874
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05304",
+   "comuna": "SAN ESTEBAN",
+   "provincia": "LOS ANDES",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -70.6134,
+    -32.9098,
+    -70.123,
+    -32.4291
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05401",
+   "comuna": "LA LIGUA",
+   "provincia": "PETORCA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.5423,
+    -32.6215,
+    -71.0459,
+    -32.1275
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05402",
+   "comuna": "CABILDO",
+   "provincia": "PETORCA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.1433,
+    -32.6346,
+    -70.4106,
+    -32.2125
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05403",
+   "comuna": "PAPUDO",
+   "provincia": "PETORCA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.4632,
+    -32.5533,
+    -71.2838,
+    -32.4022
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05404",
+   "comuna": "PETORCA",
+   "provincia": "PETORCA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.1828,
+    -32.3861,
+    -70.4448,
+    -32.0206
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05405",
+   "comuna": "ZAPALLAR",
+   "provincia": "PETORCA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.4768,
+    -32.6829,
+    -71.2008,
+    -32.4962
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05501",
+   "comuna": "QUILLOTA",
+   "provincia": "QUILLOTA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.4526,
+    -32.9734,
+    -71.1199,
+    -32.8302
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05502",
+   "comuna": "CALERA",
+   "provincia": "QUILLOTA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.234,
+    -32.8673,
+    -71.0843,
+    -32.7488
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05503",
+   "comuna": "HIJUELAS",
+   "provincia": "QUILLOTA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.1805,
+    -32.9903,
+    -71.0022,
+    -32.7351
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05504",
+   "comuna": "LA CRUZ",
+   "provincia": "QUILLOTA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.3303,
+    -32.8696,
+    -71.1561,
+    -32.779
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05506",
+   "comuna": "NOGALES",
+   "provincia": "QUILLOTA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.3191,
+    -32.8095,
+    -71.0336,
+    -32.5905
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05601",
+   "comuna": "SAN ANTONIO",
+   "provincia": "SAN ANTONIO",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.6289,
+    -33.7891,
+    -71.3281,
+    -33.5517
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05602",
+   "comuna": "ALGARROBO",
+   "provincia": "SAN ANTONIO",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.6965,
+    -33.4028,
+    -71.5222,
+    -33.2515
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05603",
+   "comuna": "CARTAGENA",
+   "provincia": "SAN ANTONIO",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.6274,
+    -33.6089,
+    -71.3278,
+    -33.4512
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05604",
+   "comuna": "EL QUISCO",
+   "provincia": "SAN ANTONIO",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.7099,
+    -33.4461,
+    -71.5886,
+    -33.3718
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05605",
+   "comuna": "EL TABO",
+   "provincia": "SAN ANTONIO",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.6801,
+    -33.5317,
+    -71.4776,
+    -33.4286
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05606",
+   "comuna": "SANTO DOMINGO",
+   "provincia": "SAN ANTONIO",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.8391,
+    -33.9562,
+    -71.5358,
+    -33.6127
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05701",
+   "comuna": "SAN FELIPE",
+   "provincia": "SAN FELIPE DE ACONCAGUA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -70.871,
+    -32.8252,
+    -70.6334,
+    -32.6451
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05702",
+   "comuna": "CATEMU",
+   "provincia": "SAN FELIPE DE ACONCAGUA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.0553,
+    -32.8255,
+    -70.8197,
+    -32.6071
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05703",
+   "comuna": "LLAILLAY",
+   "provincia": "SAN FELIPE DE ACONCAGUA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.0409,
+    -32.9801,
+    -70.7276,
+    -32.7981
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05704",
+   "comuna": "PANQUEHUE",
+   "provincia": "SAN FELIPE DE ACONCAGUA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -70.9483,
+    -32.8344,
+    -70.737,
+    -32.7308
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05705",
+   "comuna": "PUTAENDO",
+   "provincia": "SAN FELIPE DE ACONCAGUA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -70.8429,
+    -32.7152,
+    -70.2174,
+    -32.2539
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05706",
+   "comuna": "SANTA MARÍA",
+   "provincia": "SAN FELIPE DE ACONCAGUA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -70.6839,
+    -32.8136,
+    -70.5128,
+    -32.5693
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05801",
+   "comuna": "QUILPUÉ",
+   "provincia": "MARGA MARGA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.494,
+    -33.2466,
+    -70.9896,
+    -33.0007
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05802",
+   "comuna": "LIMACHE",
+   "provincia": "MARGA MARGA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.4429,
+    -33.1618,
+    -71.1356,
+    -32.9173
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "05803",
+   "comuna": "OLMUÉ",
+   "provincia": "MARGA MARGA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.2229,
+    -33.1211,
+    -71.0011,
+    -32.954
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "05804",
+   "comuna": "VILLA ALEMANA",
+   "provincia": "MARGA MARGA",
+   "cod_region": "05",
+   "region": "VALPARAÍSO",
+   "bbox": [
+    -71.4,
+    -33.1212,
+    -71.2567,
+    -33.0114
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06101",
+   "comuna": "RANCAGUA",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -70.9415,
+    -34.217,
+    -70.6768,
+    -34.0283
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06102",
+   "comuna": "CODEGUA",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -70.7271,
+    -34.1547,
+    -70.321,
+    -33.919
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06103",
+   "comuna": "COINCO",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.0893,
+    -34.3365,
+    -70.8716,
+    -34.2163
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06104",
+   "comuna": "COLTAUCO",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.1901,
+    -34.4109,
+    -70.9641,
+    -34.1647
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06105",
+   "comuna": "DOÑIHUE",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -70.995,
+    -34.2556,
+    -70.8427,
+    -34.1445
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06106",
+   "comuna": "GRANEROS",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -70.8175,
+    -34.1381,
+    -70.6703,
+    -33.9992
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06107",
+   "comuna": "LAS CABRAS",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.5762,
+    -34.329,
+    -71.0715,
+    -34.0139
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06108",
+   "comuna": "MACHALÍ",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -70.7243,
+    -34.7035,
+    -70.0092,
+    -34.0091
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06109",
+   "comuna": "MALLOA",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.0502,
+    -34.5781,
+    -70.7066,
+    -34.386
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06110",
+   "comuna": "MOSTAZAL",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -70.825,
+    -34.0421,
+    -70.3684,
+    -33.8506
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06111",
+   "comuna": "OLIVAR",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -70.9014,
+    -34.2433,
+    -70.7294,
+    -34.1885
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06112",
+   "comuna": "PEUMO",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.3069,
+    -34.4188,
+    -71.1344,
+    -34.2463
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06113",
+   "comuna": "PICHIDEGUA",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.4721,
+    -34.4853,
+    -71.1818,
+    -34.2431
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06114",
+   "comuna": "QUINTA DE TILCOCO",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.0748,
+    -34.4061,
+    -70.9285,
+    -34.3103
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06115",
+   "comuna": "RENGO",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -70.9595,
+    -34.6086,
+    -70.4674,
+    -34.2845
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06116",
+   "comuna": "REQUÍNOA",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -70.9239,
+    -34.4977,
+    -70.4539,
+    -34.2086
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06117",
+   "comuna": "SAN VICENTE",
+   "provincia": "CACHAPOAL",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.2928,
+    -34.5949,
+    -70.9628,
+    -34.3117
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06201",
+   "comuna": "PICHILEMU",
+   "provincia": "CARDENAL CARO",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -72.0517,
+    -34.5732,
+    -71.747,
+    -34.1611
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "06202",
+   "comuna": "LA ESTRELLA",
+   "provincia": "CARDENAL CARO",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.7928,
+    -34.3193,
+    -71.4498,
+    -34.0895
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06203",
+   "comuna": "LITUECHE",
+   "provincia": "CARDENAL CARO",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -72.0094,
+    -34.2443,
+    -71.4616,
+    -33.9678
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "06204",
+   "comuna": "MARCHIHUE",
+   "provincia": "CARDENAL CARO",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.879,
+    -34.5282,
+    -71.4545,
+    -34.2058
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06205",
+   "comuna": "NAVIDAD",
+   "provincia": "CARDENAL CARO",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.9441,
+    -34.1107,
+    -71.6928,
+    -33.9032
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "06206",
+   "comuna": "PAREDONES",
+   "provincia": "CARDENAL CARO",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -72.0573,
+    -34.8407,
+    -71.7807,
+    -34.5075
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "06301",
+   "comuna": "SAN FERNANDO",
+   "provincia": "COLCHAGUA",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.0473,
+    -35.0052,
+    -70.2483,
+    -34.4772
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06302",
+   "comuna": "CHÉPICA",
+   "provincia": "COLCHAGUA",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.573,
+    -34.9136,
+    -71.1201,
+    -34.6701
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06303",
+   "comuna": "CHIMBARONGO",
+   "provincia": "COLCHAGUA",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.186,
+    -34.8722,
+    -70.811,
+    -34.6075
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06304",
+   "comuna": "LOLOL",
+   "provincia": "COLCHAGUA",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.8263,
+    -34.9374,
+    -71.4781,
+    -34.6321
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06305",
+   "comuna": "NANCAGUA",
+   "provincia": "COLCHAGUA",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.3183,
+    -34.7584,
+    -71.1084,
+    -34.5859
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06306",
+   "comuna": "PALMILLA",
+   "provincia": "COLCHAGUA",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.4822,
+    -34.6217,
+    -71.252,
+    -34.4272
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06307",
+   "comuna": "PERALILLO",
+   "provincia": "COLCHAGUA",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.643,
+    -34.5669,
+    -71.3735,
+    -34.3578
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06308",
+   "comuna": "PLACILLA",
+   "provincia": "COLCHAGUA",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.1591,
+    -34.6949,
+    -71.0082,
+    -34.542
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06309",
+   "comuna": "PUMANQUE",
+   "provincia": "COLCHAGUA",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.8603,
+    -34.7,
+    -71.5351,
+    -34.4852
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "06310",
+   "comuna": "SANTA CRUZ",
+   "provincia": "COLCHAGUA",
+   "cod_region": "06",
+   "region": "LIBERTADOR GENERAL BERNARDO O'HIGGINS",
+   "bbox": [
+    -71.5479,
+    -34.7548,
+    -71.2043,
+    -34.5279
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07101",
+   "comuna": "TALCA",
+   "provincia": "TALCA",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.7238,
+    -35.5315,
+    -71.4926,
+    -35.3118
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07102",
+   "comuna": "CONSTITUCIÓN",
+   "provincia": "TALCA",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -72.6188,
+    -35.5944,
+    -71.9957,
+    -35.1044
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "07103",
+   "comuna": "CUREPTO",
+   "provincia": "TALCA",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -72.2111,
+    -35.3484,
+    -71.6711,
+    -34.9709
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "07104",
+   "comuna": "EMPEDRADO",
+   "provincia": "TALCA",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -72.4601,
+    -35.7357,
+    -72.0368,
+    -35.4776
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07105",
+   "comuna": "MAULE",
+   "provincia": "TALCA",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.8812,
+    -35.5859,
+    -71.5693,
+    -35.4443
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07106",
+   "comuna": "PELARCO",
+   "provincia": "TALCA",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.555,
+    -35.4689,
+    -71.1451,
+    -35.3056
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07107",
+   "comuna": "PENCAHUE",
+   "provincia": "TALCA",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -72.1052,
+    -35.4718,
+    -71.5567,
+    -35.1455
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07108",
+   "comuna": "RÍO CLARO",
+   "provincia": "TALCA",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.4622,
+    -35.4556,
+    -71.038,
+    -35.1311
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07109",
+   "comuna": "SAN CLEMENTE",
+   "provincia": "TALCA",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.5871,
+    -36.1791,
+    -70.3117,
+    -35.3712
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07110",
+   "comuna": "SAN RAFAEL",
+   "provincia": "TALCA",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.6426,
+    -35.3722,
+    -71.3621,
+    -35.2133
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07201",
+   "comuna": "CAUQUENES",
+   "provincia": "CAUQUENES",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -72.6488,
+    -36.2615,
+    -71.9782,
+    -35.6734
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07202",
+   "comuna": "CHANCO",
+   "provincia": "CAUQUENES",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -72.6388,
+    -35.8813,
+    -72.3237,
+    -35.5409
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "07203",
+   "comuna": "PELLUHUE",
+   "provincia": "CAUQUENES",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -72.7859,
+    -36.0474,
+    -72.4275,
+    -35.7531
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "07301",
+   "comuna": "CURICÓ",
+   "provincia": "CURICÓ",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.3831,
+    -35.5599,
+    -70.368,
+    -34.8875
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07302",
+   "comuna": "HUALAÑÉ",
+   "provincia": "CURICÓ",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.9482,
+    -35.1048,
+    -71.4573,
+    -34.8181
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07303",
+   "comuna": "LICANTÉN",
+   "provincia": "CURICÓ",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -72.1881,
+    -35.0585,
+    -71.8314,
+    -34.8763
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "07304",
+   "comuna": "MOLINA",
+   "provincia": "CURICÓ",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.5008,
+    -35.63,
+    -70.3847,
+    -35.0271
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07305",
+   "comuna": "RAUCO",
+   "provincia": "CURICÓ",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.5986,
+    -35.0548,
+    -71.2602,
+    -34.8311
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07306",
+   "comuna": "ROMERAL",
+   "provincia": "CURICÓ",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.2154,
+    -35.2723,
+    -70.3576,
+    -34.8846
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07307",
+   "comuna": "SAGRADA FAMILIA",
+   "provincia": "CURICÓ",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.7012,
+    -35.2451,
+    -71.2489,
+    -34.9803
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07308",
+   "comuna": "TENO",
+   "provincia": "CURICÓ",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.366,
+    -35.0036,
+    -70.7485,
+    -34.7871
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07309",
+   "comuna": "VICHUQUÉN",
+   "provincia": "CURICÓ",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -72.1575,
+    -34.9741,
+    -71.8681,
+    -34.6845
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "07401",
+   "comuna": "LINARES",
+   "provincia": "LINARES",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.7969,
+    -36.2262,
+    -71.0061,
+    -35.704
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07402",
+   "comuna": "COLBÚN",
+   "provincia": "LINARES",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.5184,
+    -36.5041,
+    -70.5698,
+    -35.611
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07403",
+   "comuna": "LONGAVÍ",
+   "provincia": "LINARES",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.8263,
+    -36.3886,
+    -71.0616,
+    -35.7802
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07404",
+   "comuna": "PARRAL",
+   "provincia": "LINARES",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -72.1075,
+    -36.5438,
+    -71.1063,
+    -35.9149
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07405",
+   "comuna": "RETIRO",
+   "provincia": "LINARES",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -72.039,
+    -36.2181,
+    -71.5645,
+    -35.8181
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07406",
+   "comuna": "SAN JAVIER",
+   "provincia": "LINARES",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -72.1877,
+    -35.8572,
+    -71.5802,
+    -35.4179
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07407",
+   "comuna": "VILLA ALEGRE",
+   "provincia": "LINARES",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.7734,
+    -35.7787,
+    -71.5718,
+    -35.6097
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "07408",
+   "comuna": "YERBAS BUENAS",
+   "provincia": "LINARES",
+   "cod_region": "07",
+   "region": "MAULE",
+   "bbox": [
+    -71.6654,
+    -35.7872,
+    -71.4249,
+    -35.584
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08101",
+   "comuna": "CONCEPCIÓN",
+   "provincia": "CONCEPCIÓN",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.0843,
+    -36.9268,
+    -72.8447,
+    -36.7648
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "08102",
+   "comuna": "CORONEL",
+   "provincia": "CONCEPCIÓN",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.555,
+    -37.103,
+    -72.9521,
+    -36.9046
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "08103",
+   "comuna": "CHIGUAYANTE",
+   "provincia": "CONCEPCIÓN",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.0514,
+    -36.9623,
+    -72.9425,
+    -36.8549
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08104",
+   "comuna": "FLORIDA",
+   "provincia": "CONCEPCIÓN",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -72.8709,
+    -36.9636,
+    -72.5386,
+    -36.6524
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08105",
+   "comuna": "HUALQUI",
+   "provincia": "CONCEPCIÓN",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.0134,
+    -37.2008,
+    -72.7231,
+    -36.8907
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08106",
+   "comuna": "LOTA",
+   "provincia": "CONCEPCIÓN",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.1851,
+    -37.2019,
+    -73.0415,
+    -37.0501
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "08107",
+   "comuna": "PENCO",
+   "provincia": "CONCEPCIÓN",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.0475,
+    -36.7983,
+    -72.8531,
+    -36.6903
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "08108",
+   "comuna": "SAN PEDRO DE LA PAZ",
+   "provincia": "CONCEPCIÓN",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.162,
+    -36.9764,
+    -73.0419,
+    -36.8176
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "08109",
+   "comuna": "SANTA JUANA",
+   "provincia": "CONCEPCIÓN",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.1349,
+    -37.451,
+    -72.7269,
+    -37.0677
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08110",
+   "comuna": "TALCAHUANO",
+   "provincia": "CONCEPCIÓN",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.1656,
+    -36.7956,
+    -73.0131,
+    -36.6039
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "08111",
+   "comuna": "TOMÉ",
+   "provincia": "CONCEPCIÓN",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.0018,
+    -36.7512,
+    -72.7055,
+    -36.4426
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "08112",
+   "comuna": "HUALPÉN",
+   "provincia": "CONCEPCIÓN",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.2195,
+    -36.8161,
+    -73.0662,
+    -36.7463
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "08201",
+   "comuna": "LEBU",
+   "provincia": "ARAUCO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.9613,
+    -38.4453,
+    -73.419,
+    -37.4213
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "08202",
+   "comuna": "ARAUCO",
+   "provincia": "ARAUCO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.6851,
+    -37.4511,
+    -73.0654,
+    -37.1474
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "08203",
+   "comuna": "CAÑETE",
+   "provincia": "ARAUCO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.5447,
+    -38.1306,
+    -73.0156,
+    -37.6917
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "08204",
+   "comuna": "CONTULMO",
+   "provincia": "ARAUCO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.3525,
+    -38.2969,
+    -73.0724,
+    -37.8386
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08205",
+   "comuna": "CURANILAHUE",
+   "provincia": "ARAUCO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.5054,
+    -37.6876,
+    -72.9809,
+    -37.3283
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08206",
+   "comuna": "LOS ÁLAMOS",
+   "provincia": "ARAUCO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.5789,
+    -37.8706,
+    -73.1138,
+    -37.5431
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "08207",
+   "comuna": "TIRÚA",
+   "provincia": "ARAUCO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.5298,
+    -38.4926,
+    -73.2348,
+    -38.1119
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "08301",
+   "comuna": "LOS ÁNGELES",
+   "provincia": "BIOBÍO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -72.6828,
+    -37.6615,
+    -72.0386,
+    -37.1783
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08302",
+   "comuna": "ANTUCO",
+   "provincia": "BIOBÍO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -71.9033,
+    -37.6589,
+    -71.0927,
+    -37.0042
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08303",
+   "comuna": "CABRERO",
+   "provincia": "BIOBÍO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -72.5324,
+    -37.2204,
+    -72.1825,
+    -36.8952
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08304",
+   "comuna": "LAJA",
+   "provincia": "BIOBÍO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -72.7282,
+    -37.3959,
+    -72.4322,
+    -37.2277
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08305",
+   "comuna": "MULCHÉN",
+   "provincia": "BIOBÍO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -72.5054,
+    -38.1885,
+    -71.6126,
+    -37.5572
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08306",
+   "comuna": "NACIMIENTO",
+   "provincia": "BIOBÍO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -73.072,
+    -37.63,
+    -72.5953,
+    -37.2751
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08307",
+   "comuna": "NEGRETE",
+   "provincia": "BIOBÍO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -72.6531,
+    -37.6716,
+    -72.4764,
+    -37.5179
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08308",
+   "comuna": "QUILACO",
+   "provincia": "BIOBÍO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -72.1544,
+    -38.3145,
+    -71.4108,
+    -37.6506
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08309",
+   "comuna": "QUILLECO",
+   "provincia": "BIOBÍO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -72.1775,
+    -37.5862,
+    -71.4624,
+    -37.2054
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08310",
+   "comuna": "SAN ROSENDO",
+   "provincia": "BIOBÍO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -72.8236,
+    -37.2708,
+    -72.6342,
+    -37.1658
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08311",
+   "comuna": "SANTA BÁRBARA",
+   "provincia": "BIOBÍO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -72.1779,
+    -37.8087,
+    -71.3518,
+    -37.4608
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08312",
+   "comuna": "TUCAPEL",
+   "provincia": "BIOBÍO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -72.0655,
+    -37.3499,
+    -71.4846,
+    -37.0621
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08313",
+   "comuna": "YUMBEL",
+   "provincia": "BIOBÍO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -72.7944,
+    -37.249,
+    -72.4228,
+    -36.9182
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "08314",
+   "comuna": "ALTO BIOBÍO",
+   "provincia": "BIOBÍO",
+   "cod_region": "08",
+   "region": "BIOBÍO",
+   "bbox": [
+    -71.6913,
+    -38.1228,
+    -70.9833,
+    -37.5479
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09101",
+   "comuna": "TEMUCO",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.8235,
+    -38.7824,
+    -72.4695,
+    -38.5493
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09102",
+   "comuna": "CARAHUE",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -73.5195,
+    -38.9018,
+    -73.0501,
+    -38.3939
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "09103",
+   "comuna": "CUNCO",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.3589,
+    -39.1858,
+    -71.534,
+    -38.7252
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09104",
+   "comuna": "CURARREHUE",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -71.7462,
+    -39.6371,
+    -71.3737,
+    -38.9714
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09105",
+   "comuna": "FREIRE",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.9138,
+    -39.1194,
+    -72.3002,
+    -38.8255
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09106",
+   "comuna": "GALVARINO",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -73.0057,
+    -38.594,
+    -72.6089,
+    -38.3202
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09107",
+   "comuna": "GORBEA",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.9287,
+    -39.2907,
+    -72.4049,
+    -39.0306
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09108",
+   "comuna": "LAUTARO",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.6395,
+    -38.6708,
+    -71.8523,
+    -38.4192
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09109",
+   "comuna": "LONCOCHE",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.9019,
+    -39.5102,
+    -72.3022,
+    -39.2147
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09110",
+   "comuna": "MELIPEUCO",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -71.8563,
+    -39.0137,
+    -71.3888,
+    -38.5929
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09111",
+   "comuna": "NUEVA IMPERIAL",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -73.1263,
+    -38.9128,
+    -72.799,
+    -38.4941
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09112",
+   "comuna": "PADRE LAS CASAS",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.8407,
+    -38.9083,
+    -72.3227,
+    -38.6841
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09113",
+   "comuna": "PERQUENCO",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.6404,
+    -38.514,
+    -72.2348,
+    -38.3506
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09114",
+   "comuna": "PITRUFQUÉN",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -73.0009,
+    -39.2381,
+    -72.3105,
+    -38.9718
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09115",
+   "comuna": "PUCÓN",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.0693,
+    -39.5086,
+    -71.5032,
+    -39.0657
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09116",
+   "comuna": "SAAVEDRA",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -73.4212,
+    -38.9634,
+    -73.1715,
+    -38.694
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "09117",
+   "comuna": "TEODORO SCHMIDT",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -73.3328,
+    -39.2532,
+    -72.8723,
+    -38.8888
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "09118",
+   "comuna": "TOLTÉN",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -73.243,
+    -39.4182,
+    -72.8525,
+    -39.0119
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "09119",
+   "comuna": "VILCÚN",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.5202,
+    -38.8557,
+    -71.6821,
+    -38.5559
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09120",
+   "comuna": "VILLARRICA",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.4367,
+    -39.5136,
+    -71.9103,
+    -39.0603
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09121",
+   "comuna": "CHOLCHOL",
+   "provincia": "CAUTÍN",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -73.0627,
+    -38.714,
+    -72.7563,
+    -38.4573
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09201",
+   "comuna": "ANGOL",
+   "provincia": "MALLECO",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -73.1244,
+    -38.0238,
+    -72.4824,
+    -37.5817
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09202",
+   "comuna": "COLLIPULLI",
+   "provincia": "MALLECO",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.5373,
+    -38.2103,
+    -71.6932,
+    -37.7645
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09203",
+   "comuna": "CURACAUTÍN",
+   "provincia": "MALLECO",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.1112,
+    -38.6684,
+    -71.4492,
+    -38.1949
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09204",
+   "comuna": "ERCILLA",
+   "provincia": "MALLECO",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.5774,
+    -38.19,
+    -71.986,
+    -37.9344
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09205",
+   "comuna": "LONQUIMAY",
+   "provincia": "MALLECO",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -71.6431,
+    -38.9088,
+    -70.8268,
+    -38.0845
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09206",
+   "comuna": "LOS SAUCES",
+   "provincia": "MALLECO",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -73.0327,
+    -38.1349,
+    -72.5612,
+    -37.8372
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09207",
+   "comuna": "LUMACO",
+   "provincia": "MALLECO",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -73.3407,
+    -38.4806,
+    -72.7865,
+    -38.0702
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09208",
+   "comuna": "PURÉN",
+   "provincia": "MALLECO",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -73.2041,
+    -38.1559,
+    -72.8903,
+    -37.8387
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09209",
+   "comuna": "RENAICO",
+   "provincia": "MALLECO",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.7102,
+    -37.8398,
+    -72.4599,
+    -37.6174
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09210",
+   "comuna": "TRAIGUÉN",
+   "provincia": "MALLECO",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.9005,
+    -38.4273,
+    -72.4433,
+    -38.0695
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "09211",
+   "comuna": "VICTORIA",
+   "provincia": "MALLECO",
+   "cod_region": "09",
+   "region": "LA ARAUCANÍA",
+   "bbox": [
+    -72.5399,
+    -38.4548,
+    -71.9253,
+    -38.1428
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "10101",
+   "comuna": "PUERTO MONTT",
+   "provincia": "LLANQUIHUE",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.3409,
+    -41.6974,
+    -72.3741,
+    -41.3295
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10102",
+   "comuna": "CALBUCO",
+   "provincia": "LLANQUIHUE",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.5404,
+    -41.9141,
+    -72.8785,
+    -41.5716
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10103",
+   "comuna": "COCHAMÓ",
+   "provincia": "LLANQUIHUE",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -72.6495,
+    -42.1903,
+    -71.7245,
+    -41.3146
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10104",
+   "comuna": "FRESIA",
+   "provincia": "LLANQUIHUE",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.9344,
+    -41.313,
+    -73.2848,
+    -40.9927
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "10105",
+   "comuna": "FRUTILLAR",
+   "provincia": "LLANQUIHUE",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.3969,
+    -41.2034,
+    -72.7983,
+    -40.9768
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "10106",
+   "comuna": "LOS MUERMOS",
+   "provincia": "LLANQUIHUE",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.8563,
+    -41.5595,
+    -73.2469,
+    -41.2097
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "10107",
+   "comuna": "LLANQUIHUE",
+   "provincia": "LLANQUIHUE",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.3275,
+    -41.3126,
+    -72.8897,
+    -41.1294
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "10108",
+   "comuna": "MAULLÍN",
+   "provincia": "LLANQUIHUE",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.8407,
+    -41.7734,
+    -73.1941,
+    -41.4941
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10109",
+   "comuna": "PUERTO VARAS",
+   "provincia": "LLANQUIHUE",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.357,
+    -41.4596,
+    -71.8182,
+    -40.8
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "10201",
+   "comuna": "CASTRO",
+   "provincia": "CHILOÉ",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -74.1928,
+    -42.6486,
+    -73.4023,
+    -42.3518
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10202",
+   "comuna": "ANCUD",
+   "provincia": "CHILOÉ",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -74.1606,
+    -42.255,
+    -73.471,
+    -41.7665
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10203",
+   "comuna": "CHONCHI",
+   "provincia": "CHILOÉ",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -74.1986,
+    -42.8841,
+    -73.6133,
+    -42.4856
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10204",
+   "comuna": "CURACO DE VÉLEZ",
+   "provincia": "CHILOÉ",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.6589,
+    -42.4731,
+    -73.5086,
+    -42.3815
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "10205",
+   "comuna": "DALCAHUE",
+   "provincia": "CHILOÉ",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -74.1909,
+    -42.4728,
+    -73.3527,
+    -42.152
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10206",
+   "comuna": "PUQUELDÓN",
+   "provincia": "CHILOÉ",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.7445,
+    -42.7082,
+    -73.5195,
+    -42.5685
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10207",
+   "comuna": "QUEILÉN",
+   "provincia": "CHILOÉ",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.7501,
+    -43.0162,
+    -73.3236,
+    -42.7453
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10208",
+   "comuna": "QUELLÓN",
+   "provincia": "CHILOÉ",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -74.8377,
+    -43.6808,
+    -73.4346,
+    -42.8199
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10209",
+   "comuna": "QUEMCHI",
+   "provincia": "CHILOÉ",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.5889,
+    -42.3979,
+    -73.054,
+    -41.973
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10210",
+   "comuna": "QUINCHAO",
+   "provincia": "CHILOÉ",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.5394,
+    -42.6647,
+    -73.1962,
+    -42.3646
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10301",
+   "comuna": "OSORNO",
+   "provincia": "OSORNO",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.4187,
+    -40.788,
+    -72.7685,
+    -40.4197
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "10302",
+   "comuna": "PUERTO OCTAY",
+   "provincia": "OSORNO",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.0115,
+    -41.1195,
+    -72.0376,
+    -40.7238
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "10303",
+   "comuna": "PURRANQUE",
+   "provincia": "OSORNO",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.9455,
+    -41.0639,
+    -72.9283,
+    -40.8035
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "10304",
+   "comuna": "PUYEHUE",
+   "provincia": "OSORNO",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -72.8973,
+    -40.8849,
+    -71.8255,
+    -40.5348
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "10305",
+   "comuna": "RÍO NEGRO",
+   "provincia": "OSORNO",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.8682,
+    -40.9033,
+    -72.9805,
+    -40.6309
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "10306",
+   "comuna": "SAN JUAN DE LA COSTA",
+   "provincia": "OSORNO",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.8046,
+    -40.7493,
+    -73.3061,
+    -40.2388
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10307",
+   "comuna": "SAN PABLO",
+   "provincia": "OSORNO",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.4538,
+    -40.5407,
+    -72.8549,
+    -40.3045
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "10401",
+   "comuna": "CHAITÉN",
+   "provincia": "PALENA",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -73.1049,
+    -43.7975,
+    -72.1189,
+    -42.1881
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10402",
+   "comuna": "FUTALEUFÚ",
+   "provincia": "PALENA",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -72.2418,
+    -43.4382,
+    -71.7293,
+    -42.8873
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "10403",
+   "comuna": "HUALAIHUÉ",
+   "provincia": "PALENA",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -72.8789,
+    -42.6812,
+    -72.0117,
+    -41.7255
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "10404",
+   "comuna": "PALENA",
+   "provincia": "PALENA",
+   "cod_region": "10",
+   "region": "LOS LAGOS",
+   "bbox": [
+    -72.3228,
+    -44.0671,
+    -71.581,
+    -43.2374
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "11101",
+   "comuna": "COYHAIQUE",
+   "provincia": "COYHAIQUE",
+   "cod_region": "11",
+   "region": "AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO",
+   "bbox": [
+    -72.9278,
+    -46.1408,
+    -71.3199,
+    -44.8308
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "11102",
+   "comuna": "LAGO VERDE",
+   "provincia": "COYHAIQUE",
+   "cod_region": "11",
+   "region": "AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO",
+   "bbox": [
+    -72.3898,
+    -44.8802,
+    -71.0913,
+    -43.9254
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "11201",
+   "comuna": "AYSÉN",
+   "provincia": "AYSÉN",
+   "cod_region": "11",
+   "region": "AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO",
+   "bbox": [
+    -75.6536,
+    -47.0705,
+    -71.9611,
+    -44.958
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "11202",
+   "comuna": "CISNES",
+   "provincia": "AYSÉN",
+   "cod_region": "11",
+   "region": "AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO",
+   "bbox": [
+    -75.2051,
+    -45.1054,
+    -72.0506,
+    -43.6383
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "11203",
+   "comuna": "GUAITECAS",
+   "provincia": "AYSÉN",
+   "cod_region": "11",
+   "region": "AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO",
+   "bbox": [
+    -74.175,
+    -44.1802,
+    -73.4438,
+    -43.7097
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "11301",
+   "comuna": "COCHRANE",
+   "provincia": "CAPITÁN PRAT",
+   "cod_region": "11",
+   "region": "AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO",
+   "bbox": [
+    -73.5075,
+    -47.9355,
+    -71.8503,
+    -46.8598
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "11302",
+   "comuna": "O'HIGGINS",
+   "provincia": "CAPITÁN PRAT",
+   "cod_region": "11",
+   "region": "AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO",
+   "bbox": [
+    -73.5174,
+    -49.1583,
+    -72.228,
+    -47.734
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "11303",
+   "comuna": "TORTEL",
+   "provincia": "CAPITÁN PRAT",
+   "cod_region": "11",
+   "region": "AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO",
+   "bbox": [
+    -75.6779,
+    -48.9868,
+    -73.0401,
+    -46.9623
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "11401",
+   "comuna": "CHILE CHICO",
+   "provincia": "GENERAL CARRERA",
+   "cod_region": "11",
+   "region": "AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO",
+   "bbox": [
+    -73.4122,
+    -47.0939,
+    -71.6447,
+    -46.4347
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "11402",
+   "comuna": "RÍO IBÁÑEZ",
+   "provincia": "GENERAL CARRERA",
+   "cod_region": "11",
+   "region": "AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO",
+   "bbox": [
+    -73.1257,
+    -46.685,
+    -71.7136,
+    -45.917
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "12101",
+   "comuna": "PUNTA ARENAS",
+   "provincia": "MAGALLANES",
+   "cod_region": "12",
+   "region": "MAGALLANES Y DE LA ANTÁRTICA CHILENA",
+   "bbox": [
+    -74.748,
+    -54.4999,
+    -70.2151,
+    -52.7079
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "12102",
+   "comuna": "LAGUNA BLANCA",
+   "provincia": "MAGALLANES",
+   "cod_region": "12",
+   "region": "MAGALLANES Y DE LA ANTÁRTICA CHILENA",
+   "bbox": [
+    -71.6807,
+    -52.8148,
+    -70.8714,
+    -51.9998
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "12103",
+   "comuna": "RÍO VERDE",
+   "provincia": "MAGALLANES",
+   "cod_region": "12",
+   "region": "MAGALLANES Y DE LA ANTÁRTICA CHILENA",
+   "bbox": [
+    -73.848,
+    -53.5409,
+    -71.318,
+    -52.335
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "12104",
+   "comuna": "SAN GREGORIO",
+   "provincia": "MAGALLANES",
+   "cod_region": "12",
+   "region": "MAGALLANES Y DE LA ANTÁRTICA CHILENA",
+   "bbox": [
+    -70.9162,
+    -52.7607,
+    -68.4184,
+    -51.9998
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "12201",
+   "comuna": "CABO DE HORNOS",
+   "provincia": "ANTÁRTICA CHILENA",
+   "cod_region": "12",
+   "region": "MAGALLANES Y DE LA ANTÁRTICA CHILENA",
+   "bbox": [
+    -72.1922,
+    -56.5378,
+    -66.4156,
+    -54.362
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "12301",
+   "comuna": "PORVENIR",
+   "provincia": "TIERRA DEL FUEGO",
+   "cod_region": "12",
+   "region": "MAGALLANES Y DE LA ANTÁRTICA CHILENA",
+   "bbox": [
+    -70.4675,
+    -53.8128,
+    -68.6064,
+    -52.9362
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "12302",
+   "comuna": "PRIMAVERA",
+   "provincia": "TIERRA DEL FUEGO",
+   "cod_region": "12",
+   "region": "MAGALLANES Y DE LA ANTÁRTICA CHILENA",
+   "bbox": [
+    -70.438,
+    -53.0498,
+    -68.6054,
+    -52.4529
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "12303",
+   "comuna": "TIMAUKEL",
+   "provincia": "TIERRA DEL FUEGO",
+   "cod_region": "12",
+   "region": "MAGALLANES Y DE LA ANTÁRTICA CHILENA",
+   "bbox": [
+    -71.1121,
+    -54.7891,
+    -68.6044,
+    -53.6159
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "12401",
+   "comuna": "NATALES",
+   "provincia": "ÚLTIMA ESPERANZA",
+   "cod_region": "12",
+   "region": "MAGALLANES Y DE LA ANTÁRTICA CHILENA",
+   "bbox": [
+    -75.7232,
+    -52.8316,
+    -71.6235,
+    -48.5941
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "12402",
+   "comuna": "TORRES DEL PAINE",
+   "provincia": "ÚLTIMA ESPERANZA",
+   "cod_region": "12",
+   "region": "MAGALLANES Y DE LA ANTÁRTICA CHILENA",
+   "bbox": [
+    -73.5623,
+    -51.5654,
+    -72.2459,
+    -50.6007
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13101",
+   "comuna": "SANTIAGO",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6919,
+    -33.4785,
+    -70.6251,
+    -33.4261
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13102",
+   "comuna": "CERRILLOS",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.7399,
+    -33.5314,
+    -70.6855,
+    -33.4733
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13103",
+   "comuna": "CERRO NAVIA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.7824,
+    -33.4389,
+    -70.7159,
+    -33.4117
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13104",
+   "comuna": "CONCHALÍ",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.7003,
+    -33.403,
+    -70.6569,
+    -33.3657
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13105",
+   "comuna": "EL BOSQUE",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.7008,
+    -33.5853,
+    -70.6535,
+    -33.5391
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13106",
+   "comuna": "ESTACIÓN CENTRAL",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.7338,
+    -33.4814,
+    -70.6717,
+    -33.4438
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13107",
+   "comuna": "HUECHURABA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6928,
+    -33.4055,
+    -70.5823,
+    -33.3278
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13108",
+   "comuna": "INDEPENDENCIA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6819,
+    -33.4319,
+    -70.6501,
+    -33.3989
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13109",
+   "comuna": "LA CISTERNA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6853,
+    -33.5488,
+    -70.6446,
+    -33.5108
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13110",
+   "comuna": "LA FLORIDA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6148,
+    -33.5702,
+    -70.4371,
+    -33.4913
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13111",
+   "comuna": "LA GRANJA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6367,
+    -33.5598,
+    -70.6093,
+    -33.513
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13112",
+   "comuna": "LA PINTANA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6707,
+    -33.6274,
+    -70.6052,
+    -33.555
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13113",
+   "comuna": "LA REINA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.5845,
+    -33.4655,
+    -70.4863,
+    -33.4289
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13114",
+   "comuna": "LAS CONDES",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6078,
+    -33.486,
+    -70.4273,
+    -33.3642
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13115",
+   "comuna": "LO BARNECHEA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6046,
+    -33.4906,
+    -70.1758,
+    -33.097
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13116",
+   "comuna": "LO ESPEJO",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.7063,
+    -33.5391,
+    -70.671,
+    -33.502
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13117",
+   "comuna": "LO PRADO",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.7409,
+    -33.4585,
+    -70.7056,
+    -33.4363
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13118",
+   "comuna": "MACUL",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.623,
+    -33.5103,
+    -70.5764,
+    -33.4694
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13119",
+   "comuna": "MAIPÚ",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.93,
+    -33.5715,
+    -70.7183,
+    -33.4582
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13120",
+   "comuna": "ÑUÑOA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6316,
+    -33.4749,
+    -70.5709,
+    -33.4338
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13121",
+   "comuna": "PEDRO AGUIRRE CERDA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6952,
+    -33.5108,
+    -70.6549,
+    -33.4759
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13122",
+   "comuna": "PEÑALOLÉN",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.59,
+    -33.5125,
+    -70.4374,
+    -33.459
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13123",
+   "comuna": "PROVIDENCIA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6362,
+    -33.4498,
+    -70.5822,
+    -33.4092
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13124",
+   "comuna": "PUDAHUEL",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.9553,
+    -33.488,
+    -70.7313,
+    -33.3509
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13125",
+   "comuna": "QUILICURA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.8038,
+    -33.3932,
+    -70.6799,
+    -33.3179
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13126",
+   "comuna": "QUINTA NORMAL",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.7226,
+    -33.4488,
+    -70.6714,
+    -33.4078
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13127",
+   "comuna": "RECOLETA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6583,
+    -33.4357,
+    -70.61,
+    -33.3761
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13128",
+   "comuna": "RENCA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.7826,
+    -33.4264,
+    -70.6712,
+    -33.3813
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13129",
+   "comuna": "SAN JOAQUÍN",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.642,
+    -33.5188,
+    -70.6113,
+    -33.4696
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13130",
+   "comuna": "SAN MIGUEL",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.671,
+    -33.5188,
+    -70.6366,
+    -33.4765
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13131",
+   "comuna": "SAN RAMÓN",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.655,
+    -33.5582,
+    -70.6311,
+    -33.5174
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13132",
+   "comuna": "VITACURA",
+   "provincia": "SANTIAGO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6138,
+    -33.4092,
+    -70.5176,
+    -33.3507
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13201",
+   "comuna": "PUENTE ALTO",
+   "provincia": "CORDILLERA",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6314,
+    -33.6453,
+    -70.486,
+    -33.5428
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13202",
+   "comuna": "PIRQUE",
+   "provincia": "CORDILLERA",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.6558,
+    -33.8627,
+    -70.3992,
+    -33.5787
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13203",
+   "comuna": "SAN JOSÉ DE MAIPO",
+   "provincia": "CORDILLERA",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.5009,
+    -34.291,
+    -69.7696,
+    -33.0515
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13301",
+   "comuna": "COLINA",
+   "provincia": "CHACABUCO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.7919,
+    -33.3427,
+    -70.3726,
+    -32.9421
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13302",
+   "comuna": "LAMPA",
+   "provincia": "CHACABUCO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -71.004,
+    -33.3851,
+    -70.719,
+    -33.1696
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13303",
+   "comuna": "TILTIL",
+   "provincia": "CHACABUCO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -71.0298,
+    -33.2281,
+    -70.72,
+    -32.9219
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13401",
+   "comuna": "SAN BERNARDO",
+   "provincia": "MAIPO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.8265,
+    -33.7534,
+    -70.6286,
+    -33.5239
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13402",
+   "comuna": "BUIN",
+   "provincia": "MAIPO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.8985,
+    -33.8347,
+    -70.6129,
+    -33.645
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13403",
+   "comuna": "CALERA DE TANGO",
+   "provincia": "MAIPO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.867,
+    -33.6685,
+    -70.7355,
+    -33.569
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13404",
+   "comuna": "PAINE",
+   "provincia": "MAIPO",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.9889,
+    -33.9889,
+    -70.4741,
+    -33.7372
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13501",
+   "comuna": "MELIPILLA",
+   "provincia": "MELIPILLA",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -71.4395,
+    -33.9637,
+    -70.9353,
+    -33.5386
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13502",
+   "comuna": "ALHUÉ",
+   "provincia": "MELIPILLA",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -71.3015,
+    -34.1839,
+    -70.7918,
+    -33.8889
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13503",
+   "comuna": "CURACAVÍ",
+   "provincia": "MELIPILLA",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -71.2772,
+    -33.56,
+    -70.9196,
+    -33.1979
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13504",
+   "comuna": "MARÍA PINTO",
+   "provincia": "MELIPILLA",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -71.3532,
+    -33.5884,
+    -71.0131,
+    -33.4041
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13505",
+   "comuna": "SAN PEDRO",
+   "provincia": "MELIPILLA",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -71.7152,
+    -34.0759,
+    -71.207,
+    -33.7638
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13601",
+   "comuna": "TALAGANTE",
+   "provincia": "TALAGANTE",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -71.0217,
+    -33.7232,
+    -70.7913,
+    -33.6311
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13602",
+   "comuna": "EL MONTE",
+   "provincia": "TALAGANTE",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -71.1142,
+    -33.7189,
+    -70.9354,
+    -33.6131
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13603",
+   "comuna": "ISLA DE MAIPO",
+   "provincia": "TALAGANTE",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -71.1198,
+    -33.8049,
+    -70.8203,
+    -33.6964
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13604",
+   "comuna": "PADRE HURTADO",
+   "provincia": "TALAGANTE",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.9491,
+    -33.5981,
+    -70.7784,
+    -33.5086
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "13605",
+   "comuna": "PEÑAFLOR",
+   "provincia": "TALAGANTE",
+   "cod_region": "13",
+   "region": "METROPOLITANA DE SANTIAGO",
+   "bbox": [
+    -70.9679,
+    -33.6468,
+    -70.8189,
+    -33.5753
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "14101",
+   "comuna": "VALDIVIA",
+   "provincia": "VALDIVIA",
+   "cod_region": "14",
+   "region": "LOS RÍOS",
+   "bbox": [
+    -73.4116,
+    -40.0317,
+    -72.924,
+    -39.6366
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "14102",
+   "comuna": "CORRAL",
+   "provincia": "VALDIVIA",
+   "cod_region": "14",
+   "region": "LOS RÍOS",
+   "bbox": [
+    -73.7071,
+    -40.1165,
+    -73.1384,
+    -39.8511
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "14103",
+   "comuna": "LANCO",
+   "provincia": "VALDIVIA",
+   "cod_region": "14",
+   "region": "LOS RÍOS",
+   "bbox": [
+    -72.8485,
+    -39.6459,
+    -72.3269,
+    -39.4049
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "14104",
+   "comuna": "LOS LAGOS",
+   "provincia": "VALDIVIA",
+   "cod_region": "14",
+   "region": "LOS RÍOS",
+   "bbox": [
+    -72.9822,
+    -40.0423,
+    -72.0259,
+    -39.6598
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "14105",
+   "comuna": "MÁFIL",
+   "provincia": "VALDIVIA",
+   "cod_region": "14",
+   "region": "LOS RÍOS",
+   "bbox": [
+    -73.0992,
+    -39.8192,
+    -72.5924,
+    -39.591
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "14106",
+   "comuna": "MARIQUINA",
+   "provincia": "VALDIVIA",
+   "cod_region": "14",
+   "region": "LOS RÍOS",
+   "bbox": [
+    -73.3244,
+    -39.7044,
+    -72.6013,
+    -39.2869
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "14107",
+   "comuna": "PAILLACO",
+   "provincia": "VALDIVIA",
+   "cod_region": "14",
+   "region": "LOS RÍOS",
+   "bbox": [
+    -73.1736,
+    -40.2014,
+    -72.54,
+    -39.9238
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "14108",
+   "comuna": "PANGUIPULLI",
+   "provincia": "VALDIVIA",
+   "cod_region": "14",
+   "region": "LOS RÍOS",
+   "bbox": [
+    -72.6033,
+    -40.1174,
+    -71.593,
+    -39.4195
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "14201",
+   "comuna": "LA UNIÓN",
+   "provincia": "RANCO",
+   "cod_region": "14",
+   "region": "LOS RÍOS",
+   "bbox": [
+    -73.7254,
+    -40.3608,
+    -72.5006,
+    -39.9803
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "14202",
+   "comuna": "FUTRONO",
+   "provincia": "RANCO",
+   "cod_region": "14",
+   "region": "LOS RÍOS",
+   "bbox": [
+    -72.6372,
+    -40.3549,
+    -71.6566,
+    -39.896
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "14203",
+   "comuna": "LAGO RANCO",
+   "provincia": "RANCO",
+   "cod_region": "14",
+   "region": "LOS RÍOS",
+   "bbox": [
+    -72.6838,
+    -40.5829,
+    -71.6562,
+    -40.1938
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "14204",
+   "comuna": "RÍO BUENO",
+   "provincia": "RANCO",
+   "cod_region": "14",
+   "region": "LOS RÍOS",
+   "bbox": [
+    -73.134,
+    -40.6812,
+    -71.8782,
+    -40.257
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "15101",
+   "comuna": "ARICA",
+   "provincia": "ARICA",
+   "cod_region": "15",
+   "region": "ARICA Y PARINACOTA",
+   "bbox": [
+    -70.3805,
+    -18.9036,
+    -69.4903,
+    -18.0481
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "15102",
+   "comuna": "CAMARONES",
+   "provincia": "ARICA",
+   "cod_region": "15",
+   "region": "ARICA Y PARINACOTA",
+   "bbox": [
+    -70.3508,
+    -19.23,
+    -69.071,
+    -18.6977
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "15201",
+   "comuna": "PUTRE",
+   "provincia": "PARINACOTA",
+   "cod_region": "15",
+   "region": "ARICA Y PARINACOTA",
+   "bbox": [
+    -69.6959,
+    -19.0338,
+    -68.9116,
+    -17.954
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "15202",
+   "comuna": "GENERAL LAGOS",
+   "provincia": "PARINACOTA",
+   "cod_region": "15",
+   "region": "ARICA Y PARINACOTA",
+   "bbox": [
+    -69.8261,
+    -18.1652,
+    -69.2806,
+    -17.4984
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16101",
+   "comuna": "CHILLÁN",
+   "provincia": "DIGUILLÍN",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.4684,
+    -36.7506,
+    -71.8559,
+    -36.5084
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16102",
+   "comuna": "BULNES",
+   "provincia": "DIGUILLÍN",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.4518,
+    -36.9008,
+    -72.108,
+    -36.6869
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16103",
+   "comuna": "CHILLÁN VIEJO",
+   "provincia": "DIGUILLÍN",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.3608,
+    -36.7477,
+    -72.0576,
+    -36.6139
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16104",
+   "comuna": "EL CARMEN",
+   "provincia": "DIGUILLÍN",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.2166,
+    -37.0146,
+    -71.5869,
+    -36.8264
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16105",
+   "comuna": "PEMUCO",
+   "provincia": "DIGUILLÍN",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.3856,
+    -37.0666,
+    -71.5935,
+    -36.8635
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16106",
+   "comuna": "PINTO",
+   "provincia": "DIGUILLÍN",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.0035,
+    -37.1165,
+    -71.0962,
+    -36.666
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16107",
+   "comuna": "QUILLÓN",
+   "provincia": "DIGUILLÍN",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.658,
+    -36.9393,
+    -72.376,
+    -36.6778
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16108",
+   "comuna": "SAN IGNACIO",
+   "provincia": "DIGUILLÍN",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.2027,
+    -36.9034,
+    -71.7553,
+    -36.7285
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16109",
+   "comuna": "YUNGAY",
+   "provincia": "DIGUILLÍN",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.2797,
+    -37.1978,
+    -71.5406,
+    -36.997
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16201",
+   "comuna": "QUIRIHUE",
+   "provincia": "ITATA",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.6887,
+    -36.426,
+    -72.3363,
+    -36.0641
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16202",
+   "comuna": "COBQUECURA",
+   "provincia": "ITATA",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.8525,
+    -36.3598,
+    -72.5527,
+    -36.0054
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "16203",
+   "comuna": "COELEMU",
+   "provincia": "ITATA",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.8861,
+    -36.6254,
+    -72.6069,
+    -36.3853
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "16204",
+   "comuna": "NINHUE",
+   "provincia": "ITATA",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.5512,
+    -36.4841,
+    -72.2776,
+    -36.2229
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16205",
+   "comuna": "PORTEZUELO",
+   "provincia": "ITATA",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.6294,
+    -36.642,
+    -72.3532,
+    -36.4353
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16206",
+   "comuna": "RÁNQUIL",
+   "provincia": "ITATA",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.7354,
+    -36.7338,
+    -72.4486,
+    -36.5449
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16207",
+   "comuna": "TREHUACO",
+   "provincia": "ITATA",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.871,
+    -36.5372,
+    -72.5042,
+    -36.3259
+   ],
+   "senapred_tsunami": true
+  },
+  {
+   "cut": "16301",
+   "comuna": "SAN CARLOS",
+   "provincia": "PUNILLA",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.3342,
+    -36.5521,
+    -71.6659,
+    -36.207
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16302",
+   "comuna": "COIHUECO",
+   "provincia": "PUNILLA",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.0367,
+    -36.9815,
+    -71.0877,
+    -36.4795
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16303",
+   "comuna": "ÑIQUÉN",
+   "provincia": "PUNILLA",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.1427,
+    -36.4409,
+    -71.6292,
+    -36.1235
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16304",
+   "comuna": "SAN FABIÁN",
+   "provincia": "PUNILLA",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -71.69,
+    -36.947,
+    -71.0072,
+    -36.3616
+   ],
+   "senapred_tsunami": false
+  },
+  {
+   "cut": "16305",
+   "comuna": "SAN NICOLÁS",
+   "provincia": "PUNILLA",
+   "cod_region": "16",
+   "region": "ÑUBLE",
+   "bbox": [
+    -72.4063,
+    -36.6251,
+    -72.0489,
+    -36.3492
+   ],
+   "senapred_tsunami": false
+  }
+ ]
+}

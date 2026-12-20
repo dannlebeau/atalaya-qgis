@@ -4,6 +4,12 @@ Todos los cambios relevantes de este proyecto se documentan en este archivo.
 
 El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
+## [0.7.2] - 2026-12-19
+
+### Security
+
+- Las descargas solo abren URL `https`: cualquier otro esquema (`file:`, `http:` u otros) se rechaza antes de abrirlo. Lo pedía el análisis de seguridad de plugins.qgis.org (Bandit B310).
+
 ## [0.7.1] - 2026-12-19
 
 ### Changed

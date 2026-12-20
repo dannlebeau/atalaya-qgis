@@ -15,12 +15,15 @@ class ErrorDescarga(RuntimeError):
 
 
 def abrir(url, datos=None, timeout=120, intentos=3):
-    """Respuesta HTTP (bytes) con reintentos ante fallas transitorias."""
+    """Respuesta HTTP (bytes) con reintentos ante fallas transitorias. Solo acepta URL https."""
+    if urllib.parse.urlsplit(url).scheme.lower() != "https":
+        raise ErrorDescarga("Solo se descarga por https: {}".format(url.split("?")[0]))
     ultimo = None
     for i in range(intentos):
         try:
             req = urllib.request.Request(url, data=datos, headers={"User-Agent": AGENTE})
-            with urllib.request.urlopen(req, timeout=timeout) as r:
+            # El esquema se comprobó arriba (solo https): no abre file:/ ni esquemas propios (Bandit B310).
+            with urllib.request.urlopen(req, timeout=timeout) as r:  # nosec B310
                 return r.read()
         except urllib.error.HTTPError as e:
             ultimo = e

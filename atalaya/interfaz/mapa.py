@@ -1,15 +1,13 @@
 """Mapa listo para imprimir (PDF A4 horizontal): zona, minutos por manzana, leyenda, escala y fuentes."""
 
 from qgis.core import (
-    QgsLayoutExporter, QgsLayoutItemLabel, QgsLayoutItemLegend, QgsLayoutItemMap, QgsLayoutItemScaleBar,
+    Qgis, QgsLayoutExporter, QgsLayoutItemLabel, QgsLayoutItemLegend, QgsLayoutItemMap, QgsLayoutItemScaleBar,
     QgsLayoutPoint, QgsLayoutSize, QgsPrintLayout, QgsProject, QgsRasterLayer, QgsRectangle, QgsTextFormat,
-    QgsUnitTypes,
 )
 from qgis.PyQt.QtGui import QFont
 
 OSM = "type=xyz&url=https://tile.openstreetmap.org/{z}/{x}/{y}.png&zmax=19&zmin=0"
-MM = QgsUnitTypes.LayoutMillimeters if hasattr(QgsUnitTypes, "LayoutMillimeters") else \
-    QgsUnitTypes.LayoutUnit.LayoutMillimeters
+MM = Qgis.LayoutUnit.Millimeters  # enumeración con alcance (QGIS 3.30 o superior), válida en Qt5 y Qt6
 
 
 def _etiqueta(layout, texto, x, y, ancho, alto, tamano, negrita=False):

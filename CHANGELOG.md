@@ -4,6 +4,12 @@ Todos los cambios relevantes de este proyecto se documentan en este archivo.
 
 El formato sigue [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) y el proyecto usa [Versionado Semántico](https://semver.org/lang/es/).
 
+## [0.7.3] - 2026-12-19
+
+### Fixed
+
+- Mapa para imprimir: la unidad del diseño usa `Qgis.LayoutUnit.Millimeters`, la enumeración con alcance que piden Qt6 y QGIS 4, en vez de `QgsUnitTypes.LayoutMillimeters`. Lo marcaba la revisión de compatibilidad con Qt6 de plugins.qgis.org.
+
 ## [0.7.2] - 2026-12-19
 
 ### Security

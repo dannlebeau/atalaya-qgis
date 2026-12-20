@@ -57,7 +57,7 @@ Es una herramienta de análisis preliminar: no reemplaza las cartas del SHOA, lo
 En formato APA 7, con la versión que usaste (el panel la muestra bajo el pie, con un enlace para copiarla):
 
 ```text
-LeBeau, D. (2026). Atalaya (Versión 0.7.2) [Complemento de QGIS]. Geopolis. https://www.geopolis.cl
+LeBeau, D. (2026). Atalaya (Versión 0.7.3) [Complemento de QGIS]. Geopolis. https://www.geopolis.cl
 ```
 
 ## Contribuir
